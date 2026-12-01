@@ -6,37 +6,22 @@
 
 **Clinical laboratory professional · Computer Engineering graduate**
 
-Health and computing are both part of who I am. I work in a clinical laboratory in Portugal and build software and data projects through coursework, training and personal projects.
+I work in clinical laboratory science in Portugal and build software and data projects through coursework, training and personal projects. I brought my interest in data quality to Health Insights, where I modelled and tested public birth data before presenting it in a dashboard.
 
 I'm looking for my first role in IT, ideally a part-time junior position or internship that fits around my shifts. I'm also open to full-time roles depending on the conditions and opportunities for professional growth.
 
 **[Portfolio ↗](https://bypaula.vercel.app/?lang=en)** · [CV ↗](https://bypaula.vercel.app/cv.html?lang=en) · [LinkedIn ↗](https://www.linkedin.com/in/paulasrodrigues/) · [Email](mailto:paulamsr@hotmail.com)
 
-## Start here
+## Featured projects
 
-- **[Health Insights](https://github.com/paula-marisa/health_insights)** — A personal data engineering project using public birth data, from ingestion to a Streamlit dashboard.
-- **[RobDroneGo](https://github.com/paula-marisa/Sem5pi-23-24-77)** — An academic team prototype for managing a fleet of robots and drones.
+- **[Health Insights](https://github.com/paula-marisa/health_insights)** — Personal project that models public SINASC birth data, runs quality checks and presents the results in Streamlit.
+- **[RobDroneGo](https://github.com/paula-marisa/Sem5pi-23-24-77)** — Academic team prototype for fleet management, task requests and execution planning, with Angular, Node.js and .NET.
 - **[[RE]Start — Data Engineering](https://github.com/paula-marisa/REStart_Project)** — A bootcamp ETL project with automated data validation, tests and Airflow orchestration.
 
 <details>
-<summary>Explore all projects and technologies</summary>
+<summary>More projects and technical skills</summary>
 
-## Selected projects
-
-### [Health Insights](https://github.com/paula-marisa/health_insights)
-Personal learning project using public SINASC birth data. Simulated end-to-end data engineering workflow: ingestion, dimensional modelling, quality tests and a Streamlit dashboard, with Snowflake and Databricks interoperability.
-
-`Python` · `SQL` · `Pandas` · `Snowflake` · `dbt` · `Databricks` · `Streamlit`
-
-### [RobDroneGo](https://github.com/paula-marisa/Sem5pi-23-24-77)
-Academic team prototype for robot and drone fleet management, task requests and execution planning. Technologies describe the overall group project; some modules are incomplete.
-
-`TypeScript` · `Angular` · `Node.js` · `Express` · `MongoDB` · `C#` · `.NET` · `Prolog`
-
-### [[RE]Start — Data Engineering](https://github.com/paula-marisa/REStart_Project)
-Bootcamp project: modular ETL for public financial data, validation, execution logs, automated tests, Apache Airflow orchestration and Google Cloud Storage integration.
-
-`Python` · `Pandas` · `Apache Airflow` · `Docker` · `Google Cloud Storage` · `pytest`
+## More selected projects
 
 ### [Federated Learning Dashboard](https://github.com/paula-marisa/FL_Dashboard)
 Academic dashboard for **simulated** federated learning rounds and agent communication. Uses PEAK agents, XMPP and Prosody in Docker; the React UI is based on Creative Tim's Material Dashboard 2 React template. It does not report actual model-training results.
@@ -87,6 +72,8 @@ Foundations and tools explored through training, coursework and personal project
 | Low-code platforms | OutSystems O11 and ODC — training and Associate Developer certifications listed in my portfolio |
 
 </details>
+
+[Explore all eight projects in the portfolio ↗](https://bypaula.vercel.app/?lang=en#projetos)
 
 ## Education and further training
 
