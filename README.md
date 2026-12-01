@@ -1,71 +1,27 @@
-<!-- ========================= HEADER ========================= -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&height=240&color=F6E1E8&text=Paula%20Rodrigues&fontSize=50&fontColor=755B66&animation=fadeIn&fontAlignY=50" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Montserrat&weight=500&size=21&duration=3000&pause=1200&color=8A657D&center=true&vCenter=true&width=750&lines=Computer+Engineering+Graduate+%F0%9F%96%A5%EF%B8%8F;Software+%E2%80%A2+Data+%E2%80%A2+Web+%E2%80%A2+Technology+%E2%80%A2+Cybersecurity;Exploring+Different+Areas+of+IT;Always+Learning+%26+Building+%F0%9F%8D%80%F0%9F%A4%9E" />
-
-<br>
-
-<a href="https://www.linkedin.com/in/paulasrodrigues">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-C28FA3?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://bypaula.vercel.app/?lang=en">
+  <img src="assets/lab-and-code.webp" width="100%" alt="Illustration of a clinical microscope and a laptop connected by a coral cable" />
 </a>
 
-<a href="https://bypaula.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-C28FA3?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
+# Hi, I'm Paula Rodrigues 👋
 
-<a href="https://github.com/paula-marisa">
-  <img src="https://img.shields.io/badge/GitHub-paula--marisa-C28FA3?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**Clinical laboratory professional · Computer Engineering graduate**
 
-<br><br>
+Health and computing are both part of who I am. I work in a clinical laboratory in Portugal and build software and data projects through my studies and in my own time.
 
-<img src="https://komarev.com/ghpvc/?username=paula-marisa&color=C28FA3&style=flat-square&label=Profile+Views" />
+I'm looking for my first role in IT, ideally a part-time junior position or internship that fits around my shifts. I'm also open to full-time roles depending on the opportunity.
 
-</div>
+**[Portfolio ↗](https://bypaula.vercel.app/?lang=en)** · [CV ↗](https://bypaula.vercel.app/cv.html?lang=en) · [LinkedIn ↗](https://www.linkedin.com/in/paulasrodrigues/) · [Email](mailto:paulamsr@hotmail.com)
 
----
+## Start here
 
-<p align="center">
+- **[Health Insights](https://github.com/paula-marisa/health_insights)** — A personal data engineering project using public birth data, from ingestion to a Streamlit dashboard.
+- **[RobDroneGo](https://github.com/paula-marisa/Sem5pi-23-24-77)** — An academic team prototype for managing a fleet of robots and drones.
+- **[paula.](https://github.com/paula-marisa/portefoliohero)** — My bilingual portfolio, with a 3D character and a project gallery.
 
-`01000010 01110101 01101001 01101100 01100100 00101110  01001100 01100101 01100001 01110010 01101110 00101110  01000101 01111000 01110000 01101100 01101111 01110010 01100101 00101110`
-
-</p>
-
----
-
-## About me
-
-Hi! I'm **Paula Rodrigues**, from Portugal. I hold bachelor's degrees in **Clinical Analysis and Public Health (ESTSP, 2014)** and **Computer Engineering (ISEP, 2024)**. I currently work in clinical laboratory science and bring that experience of accuracy, responsibility and teamwork to my technology projects.
-
-I continue to explore different areas of IT through academic and personal projects, training and bootcamps. I'm looking for my first professional opportunity in IT, preferably part-time, in a junior role or internship. I'm open to full-time offers depending on the conditions and opportunities for growth, as well as remote and hybrid work.
-
-**[Visit my portfolio →](https://bypaula.vercel.app/?lang=en)** · [CV / printable PDF →](https://bypaula.vercel.app/cv.html?lang=en)
-
----
-
-## Technical knowledge
-
-Technologies explored through training and academic or personal projects. These lists describe exposure and project context rather than professional proficiency; team project technologies do not necessarily represent individual contributions.
-
-| Area | Technologies and concepts |
-|---|---|
-| Programming languages | JavaScript, TypeScript, Python, Dart, C#, Prolog |
-| Application development | HTML, CSS, React, Angular, Next.js, Tailwind CSS, Flutter, Node.js, Express, .NET, Electron, Three.js |
-| Databases and platforms | SQL (query language), MongoDB, PostgreSQL, Firebase (Cloud Firestore) |
-| Data analysis and visualisation | Pandas, NumPy, Jupyter Notebook, Matplotlib, Seaborn, ECharts, scikit-learn, Streamlit |
-| Data engineering | Databricks, Snowflake, dbt, Apache Airflow, Google Cloud Storage, ETL concepts |
-| Development tools | Git, GitHub, Docker, Vite, pytest, Cypress, Vercel |
-| Networks and cybersecurity | Fundamentals of networking and cybersecurity, complemented by training |
-| Low-code platforms | OutSystems O11 and ODC — training and Associate Developer certifications listed in my portfolio |
-
----
+<details>
+<summary>Explore all projects and technologies</summary>
 
 ## Selected projects
-
-The same eight selected projects are presented in my [portfolio](https://bypaula.vercel.app/#projetos).
 
 ### [Health Insights](https://github.com/paula-marisa/health_insights)
 Personal learning project using public SINASC birth data. Simulated end-to-end data engineering workflow: ingestion, dimensional modelling, quality tests and a Streamlit dashboard, with Snowflake and Databricks interoperability.
@@ -112,7 +68,6 @@ Bilingual, responsive web portfolio with light/dark themes, project filters and 
 
 `HTML` · `CSS` · `JavaScript` · `Three.js` · `GitHub` · `Vercel`
 
----
 
 ## Other learning projects
 
@@ -122,7 +77,23 @@ Bilingual, responsive web portfolio with light/dark themes, project filters and 
 | [MedicVoice](https://github.com/paula-marisa/MedicVoice) | Experimental healthcare web application; not for clinical use or real patient data. |
 | [Melanie's Smoothies](https://github.com/paula-marisa/melanies_smoothies) | Snowflake course exercise for a smoothie order form. |
 
----
+
+## Technical knowledge
+
+Foundations and tools explored through training, coursework and personal projects.
+
+| Area | Technologies and concepts |
+|---|---|
+| Programming languages | JavaScript, TypeScript, Python, Dart, C#, Prolog |
+| Application development | HTML, CSS, React, Angular, Next.js, Tailwind CSS, Flutter, Node.js, Express, .NET, Electron, Three.js |
+| Databases and platforms | SQL (query language), MongoDB, PostgreSQL, Firebase (Cloud Firestore) |
+| Data analysis and visualisation | Pandas, NumPy, Jupyter Notebook, Matplotlib, Seaborn, ECharts, scikit-learn, Streamlit |
+| Data engineering | Databricks, Snowflake, dbt, Apache Airflow, Google Cloud Storage, ETL concepts |
+| Development tools | Git, GitHub, Docker, Vite, pytest, Cypress, Vercel |
+| Networks and cybersecurity | Fundamentals of networking and cybersecurity, complemented by training |
+| Low-code platforms | OutSystems O11 and ODC — training and Associate Developer certifications listed in my portfolio |
+
+</details>
 
 ## Education and further training
 
@@ -136,22 +107,5 @@ Bilingual, responsive web portfolio with light/dark themes, project filters and 
 
 More training and professional experience are available in my [portfolio](https://bypaula.vercel.app/#percurso).
 
----
 
-## Let's connect
-
-I'm open to opportunities in different areas of IT and interested in teams where I can learn, contribute and grow.
-
-**Portugal** · Portuguese (native) · English (B2)
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/paulasrodrigues/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C28FA3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:paulamsr@hotmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-C28FA3?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://bypaula.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-C28FA3?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-
-**Keep learning. Keep building. Keep exploring.**
-
-☘︎ · ✦ · ☘︎ · ✦ · ☘︎
-
-</div>
+**Languages** · Portuguese (native) · English (B2)
