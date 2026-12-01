@@ -1,5 +1,5 @@
 <a href="https://bypaula.vercel.app/?lang=en">
-  <img src="assets/lab-and-code.webp" width="100%" alt="Illustration of a clinical microscope and a laptop connected by a coral cable" />
+  <img src="assets/lab-workbench.webp" width="100%" alt="A microscope and a laptop showing code on a clinical laboratory workbench" />
 </a>
 
 # Hi, I'm Paula Rodrigues 👋
