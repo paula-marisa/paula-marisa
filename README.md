@@ -1,5 +1,5 @@
 <a href="https://bypaula.vercel.app/?lang=en">
-  <img src="assets/lab-workbench.webp" width="100%" alt="A microscope and a laptop showing code on a clinical laboratory workbench" />
+  <img src="assets/lab-and-code-rose.webp" width="100%" alt="A stylised 3D illustration of a microscope and a laptop showing code in soft pink and plum tones" />
 </a>
 
 # Hi, I'm Paula Rodrigues 👋
